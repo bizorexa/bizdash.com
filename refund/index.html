@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Refund &amp; Cancellation Policy — BizDash by Bizorexa</title>
+<meta name="description" content="When refunds are available, how to request one, and what happens when you cancel BizDash." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#050816;--panel:rgba(18,24,46,.72);--border:rgba(255,255,255,.08);
+  --text:#fff;--muted:#97a0c3;--blue:#3b82f6;--blue-2:#4f8cff;
+  --card:rgba(20,28,52,.78);--radius:18px;
+}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{
+  font-family:'Inter',sans-serif;color:var(--text);
+  background:
+    radial-gradient(circle at 10% 0%,rgba(59,130,246,.18),transparent 35%),
+    radial-gradient(circle at 90% 10%,rgba(139,92,246,.12),transparent 30%),
+    linear-gradient(180deg,#060816 0%,#091127 100%);
+  background-attachment:fixed;-webkit-font-smoothing:antialiased;line-height:1.65;
+}
+::selection{background:var(--blue);color:#fff}
+
+header{position:sticky;top:0;z-index:100;backdrop-filter:blur(20px);background:rgba(7,10,24,.72);border-bottom:1px solid rgba(255,255,255,.05)}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;text-decoration:none;color:#fff}
+.logo-box{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,#3b82f6,#2563eb);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(59,130,246,.4)}
+.logo-bars{display:flex;gap:3px;align-items:flex-end}
+.logo-bars span{width:4px;border-radius:8px;background:#fff}
+.logo-bars span:nth-child(1){height:9px}
+.logo-bars span:nth-child(2){height:14px}
+.logo-bars span:nth-child(3){height:20px}
+.back-link{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);transition:all .25s}
+.back-link:hover{color:#fff;background:rgba(255,255,255,.08);border-color:rgba(59,130,246,.4)}
+
+main{max-width:840px;margin:auto;padding:60px 24px 80px;position:relative;z-index:2}
+.eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25);color:#8eb6ff;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:48px;line-height:1.05;letter-spacing:-2px;font-weight:800;margin-bottom:18px}
+.lead{color:var(--muted);font-size:18px;line-height:1.6;margin-bottom:14px}
+.updated{color:#6f7896;font-size:13px;margin-bottom:48px;font-weight:500}
+
+h2{font-size:26px;font-weight:700;margin:48px 0 18px;letter-spacing:-.5px;color:#fff;padding-top:6px}
+h3{font-size:18px;font-weight:700;margin:28px 0 12px;color:#cbd5ff}
+p{color:#cbd5ff;margin-bottom:14px;font-size:15.5px}
+ul,ol{margin:14px 0 18px 22px;color:#cbd5ff}
+li{margin-bottom:8px;font-size:15.5px}
+li strong{color:#fff;font-weight:600}
+strong{color:#fff;font-weight:600}
+a{color:#8eb6ff;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#4f8cff}
+
+.callout{background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);border-left:4px solid #4f8cff;border-radius:14px;padding:20px 22px;margin:24px 0}
+.callout p{margin:0;font-size:15px}
+.callout strong{display:block;margin-bottom:6px;color:#8eb6ff;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+
+.contact-block{margin-top:48px;padding:28px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.contact-block h3{margin-top:0;color:#fff;font-size:20px}
+.contact-block p{margin-bottom:6px;font-size:15px}
+
+footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-align:center;color:var(--muted);background:rgba(0,0,0,.2);margin-top:60px}
+.foot-tagline{font-size:13px;color:#6f7896;margin-bottom:14px;letter-spacing:.3px}
+.foot-links{display:flex;justify-content:center;gap:24px;margin-bottom:14px;flex-wrap:wrap}
+.foot-links a{color:var(--muted);text-decoration:none;font-size:14px}
+.foot-links a:hover{color:#fff}
+.foot-copy{font-size:13px;color:#6f7896}
+
+@media(max-width:780px){
+  h1{font-size:36px;letter-spacing:-1.5px}
+  h2{font-size:22px}
+  .nav{padding:14px 20px}
+  main{padding:40px 20px 60px}
+  .lead{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="../" class="logo">
+      <div class="logo-box">
+        <div class="logo-bars"><span></span><span></span><span></span></div>
+      </div>
+      BizDash
+    </a>
+    <a href="../" class="back-link">← Back to home</a>
+  </div>
+</header>
+
+<main>
+  <div class="eyebrow">Refund &amp; Cancellation</div>
+  <h1>When refunds apply and how to request one</h1>
+  <p class="lead">We want you to be confident before you pay. This policy explains when a refund is available, how to request one, and what happens to your plan when you cancel.</p>
+  <p class="updated">Last updated: 14 June 2026</p>
+
+  <div class="callout">
+    <strong>Quick summary</strong>
+    <p>You can request a full refund within <strong>7 days of your first purchase</strong> for any reason. After 7 days, paid plans are non-refundable for the current annual term, but you can cancel renewal at any time and your plan stays active until its expiry date.</p>
+  </div>
+
+  <h2>1. Free trial — no payment involved</h2>
+  <p>Every new account gets a <strong>15-day free trial of the Pro plan</strong> automatically on signup. No card or payment information is required to start the trial. When the trial period ends, your account drops to the Free plan automatically — there is nothing to refund because no money changed hands.</p>
+
+  <h2>2. 7-day money-back guarantee on first purchase</h2>
+  <p>If you upgrade to a paid plan (Pro or Max) and decide within 7 days of payment that BizDash is not right for you, we will refund <strong>100% of the amount you paid</strong>. To qualify:</p>
+  <ul>
+    <li>The refund request must be made within <strong>7 calendar days</strong> of the payment date shown on your Razorpay receipt.</li>
+    <li>This applies only to your <strong>first paid purchase</strong> on the account. Subsequent renewals are non-refundable (see Section 3).</li>
+    <li>Email us at <a href="mailto:support@bizorexa.com">support@bizorexa.com</a> with your registered email, the order ID from your Razorpay receipt, and a brief reason (the reason is optional but helps us improve).</li>
+  </ul>
+
+  <h2>3. Refunds after the 7-day window</h2>
+  <p>After the 7-day money-back window, paid plans are <strong>non-refundable for the remainder of the current annual term</strong>. We do not pro-rate refunds for unused time. This is consistent with annual SaaS billing and lets us keep prices low.</p>
+  <p>You can still cancel renewal at any time (see Section 5), and your plan will stay active until its current expiry date.</p>
+
+  <h2>4. Exceptional refunds we may grant</h2>
+  <p>At our sole discretion, we may issue a refund or service credit outside the 7-day window if:</p>
+  <ul>
+    <li>BizDash was unusable for an extended period due to a fault on our side, and we were unable to restore service.</li>
+    <li>You were charged for a plan you did not authorise (e.g. fraudulent use of your card by a third party). In such cases, please also raise a dispute with your bank or Razorpay.</li>
+    <li>A clear billing error on our part — for example, double-charging the same order.</li>
+  </ul>
+  <p>Email <a href="mailto:support@bizorexa.com">support@bizorexa.com</a> with details and we will investigate within 7 business days.</p>
+
+  <h2>5. Cancelling your plan</h2>
+  <p>You can cancel renewal of a paid plan at any time, without contacting us, by either:</p>
+  <ul>
+    <li>Simply not renewing when the plan expiry date arrives — we do <strong>not</strong> auto-renew subscriptions. When your plan window ends, your account drops to the Free plan automatically.</li>
+    <li>Writing to <a href="mailto:support@bizorexa.com">support@bizorexa.com</a> to confirm cancellation, if you want a written record.</li>
+  </ul>
+  <p>Cancelling renewal does <strong>not</strong> end your current plan immediately or trigger a refund. You keep all your paid-tier features until the plan's existing expiry date. After expiry, your account quietly drops to Free with the corresponding feature limits.</p>
+
+  <h2>6. Account closure</h2>
+  <p>You can close your account at any time by writing to <a href="mailto:support@bizorexa.com">support@bizorexa.com</a> from the email address registered to the account. Account closure:</p>
+  <ul>
+    <li>Permanently disables your login.</li>
+    <li>Does <strong>not</strong> automatically trigger a refund — refund eligibility is determined by the timing rules in Sections 2 and 3.</li>
+    <li>Begins our data-deletion process under our <a href="../privacy/">Privacy Policy</a> (business records retained for 8 years as required by Indian tax law; everything else deleted within 90 days).</li>
+  </ul>
+
+  <h2>7. How refunds are processed</h2>
+  <ul>
+    <li>Refunds are processed through <strong>Razorpay</strong> back to the original payment method (card, UPI, net banking) used for the purchase.</li>
+    <li>Typical processing time is <strong>5 to 7 business days</strong> from the date we initiate the refund.</li>
+    <li>Bank processing time may add a further 2 to 5 working days, particularly for credit-card refunds.</li>
+    <li>You will receive an email confirmation when the refund is initiated. If the refund has not appeared after 10 business days, please contact us and your bank.</li>
+  </ul>
+
+  <h2>8. What is not refundable</h2>
+  <p>The following are not eligible for refund:</p>
+  <ul>
+    <li>Plans cancelled after the 7-day money-back window, for the remainder of the current term.</li>
+    <li>Time during which the service was available but not used by you.</li>
+    <li>Goods and Services Tax (GST) where it is non-refundable under Indian tax law (handled by Razorpay's compliance process).</li>
+    <li>Refund requests made more than 60 days after the payment date.</li>
+  </ul>
+
+  <h2>9. Disputes</h2>
+  <p>If you disagree with a refund decision, write to <a href="mailto:support@bizorexa.com">support@bizorexa.com</a> with the subject line "Refund Dispute" and any supporting information. We will review the case within 7 business days. Unresolved disputes are governed by the dispute-resolution clause in our <a href="../terms/">Terms of Service</a>, which directs them to the courts of Pune, Maharashtra, India.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>We may update this Refund Policy from time to time. Changes apply only to purchases made <strong>after</strong> the update takes effect. The "Last updated" date at the top of this page always reflects the current version. Material changes will be notified by email at least 30 days in advance.</p>
+
+  <h2>11. Contact us</h2>
+  <div class="contact-block">
+    <h3>Billing &amp; refunds — Bizorexa</h3>
+    <p><strong>Email:</strong> <a href="mailto:support@bizorexa.com">support@bizorexa.com</a></p>
+    <p><strong>Subject line for fastest response:</strong> "Refund request — [your registered email]"</p>
+    <p>We aim to acknowledge within 48 hours and complete refund processing within 7 business days of approval.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="foot-tagline">Bizorexa builds BizDash — a modern business platform for Indian salons and food businesses.</div>
+  <div class="foot-links">
+    <a href="../">Home</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="../terms/">Terms</a>
+    <a href="./">Refunds</a>
+    <a href="mailto:support@bizorexa.com">Contact</a>
+  </div>
+  <div class="foot-copy">© 2026 Bizorexa. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Bizorexa — the team behind BizDash</title>
+<meta name="description" content="Bizorexa is an Indian partnership firm building BizDash, a desktop-first business platform for salons, restaurants and service businesses." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#050816;--panel:rgba(18,24,46,.72);--border:rgba(255,255,255,.08);
+  --text:#fff;--muted:#97a0c3;--blue:#3b82f6;--blue-2:#4f8cff;
+  --card:rgba(20,28,52,.78);--radius:18px;
+}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{
+  font-family:'Inter',sans-serif;color:var(--text);
+  background:
+    radial-gradient(circle at 10% 0%,rgba(59,130,246,.18),transparent 35%),
+    radial-gradient(circle at 90% 10%,rgba(139,92,246,.12),transparent 30%),
+    linear-gradient(180deg,#060816 0%,#091127 100%);
+  background-attachment:fixed;-webkit-font-smoothing:antialiased;line-height:1.65;
+}
+::selection{background:var(--blue);color:#fff}
+
+header{position:sticky;top:0;z-index:100;backdrop-filter:blur(20px);background:rgba(7,10,24,.72);border-bottom:1px solid rgba(255,255,255,.05)}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;text-decoration:none;color:#fff}
+.logo-box{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,#3b82f6,#2563eb);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(59,130,246,.4)}
+.logo-bars{display:flex;gap:3px;align-items:flex-end}
+.logo-bars span{width:4px;border-radius:8px;background:#fff}
+.logo-bars span:nth-child(1){height:9px}
+.logo-bars span:nth-child(2){height:14px}
+.logo-bars span:nth-child(3){height:20px}
+.back-link{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);transition:all .25s}
+.back-link:hover{color:#fff;background:rgba(255,255,255,.08);border-color:rgba(59,130,246,.4)}
+
+main{max-width:840px;margin:auto;padding:60px 24px 80px;position:relative;z-index:2}
+.eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25);color:#8eb6ff;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:48px;line-height:1.05;letter-spacing:-2px;font-weight:800;margin-bottom:18px}
+.lead{color:var(--muted);font-size:18px;line-height:1.6;margin-bottom:44px}
+
+h2{font-size:26px;font-weight:700;margin:44px 0 16px;letter-spacing:-.5px;color:#fff;padding-top:6px}
+p{color:#cbd5ff;margin-bottom:14px;font-size:15.5px}
+ul{margin:14px 0 18px 22px;color:#cbd5ff}
+li{margin-bottom:8px;font-size:15.5px}
+li strong{color:#fff;font-weight:600}
+strong{color:#fff;font-weight:600}
+a{color:#8eb6ff;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#4f8cff}
+
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 8px}
+.fact{padding:20px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.fact .label{font-size:12px;color:#8eb6ff;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.fact .value{font-size:15px;color:#fff;font-weight:500}
+
+.contact-block{margin-top:44px;padding:28px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.contact-block h3{margin-top:0;color:#fff;font-size:20px;margin-bottom:10px}
+.contact-block p{margin-bottom:6px;font-size:15px}
+
+footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-align:center;color:var(--muted);background:rgba(0,0,0,.2);margin-top:60px}
+.foot-tagline{font-size:13px;color:#6f7896;margin-bottom:14px;letter-spacing:.3px}
+.foot-links{display:flex;justify-content:center;gap:24px;margin-bottom:14px;flex-wrap:wrap}
+.foot-links a{color:var(--muted);text-decoration:none;font-size:14px}
+.foot-links a:hover{color:#fff}
+.foot-copy{font-size:13px;color:#6f7896}
+
+@media(max-width:780px){
+  h1{font-size:36px;letter-spacing:-1.5px}
+  h2{font-size:22px}
+  .nav{padding:14px 20px}
+  main{padding:40px 20px 60px}
+  .lead{font-size:16px}
+  .fact-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="../" class="logo">
+      <div class="logo-box">
+        <div class="logo-bars"><span></span><span></span><span></span></div>
+      </div>
+      BizDash
+    </a>
+    <a href="../" class="back-link">← Back to home</a>
+  </div>
+</header>
+
+<main>
+  <div class="eyebrow">About</div>
+  <h1>The team behind BizDash</h1>
+  <p class="lead">Bizorexa is a small, India-based team building a single piece of software very carefully: BizDash, a desktop-first business operating platform for salons, restaurants and other service businesses.</p>
+
+  <h2>What we do</h2>
+  <p>Most business software built for Indian shops is either a spreadsheet with a UI on top, or a heavy enterprise product that assumes an IT team. BizDash sits between: fast enough for a walk-in counter, thoughtful enough to run a real business on. It handles billing, staff, customers, invoices, expenses and revenue in one workspace — with real offline support, so the shop doesn't stop when the internet does.</p>
+  <p>The Windows and Android builds are live today. macOS, iOS and Linux ship from the same Flutter codebase and are on the roadmap.</p>
+
+  <h2>Who we are</h2>
+  <p>Bizorexa is registered as a <strong>partnership firm</strong> under Indian law, headquartered in <strong>Pune, Maharashtra</strong>. Legal, billing and support are all operated from the same registered address.</p>
+
+  <div class="fact-grid">
+    <div class="fact"><div class="label">Legal entity</div><div class="value">Bizorexa (Partnership firm)</div></div>
+    <div class="fact"><div class="label">Jurisdiction</div><div class="value">Pune, Maharashtra, India</div></div>
+    <div class="fact"><div class="label">Product</div><div class="value">BizDash — desktop &amp; mobile business platform</div></div>
+    <div class="fact"><div class="label">Founded</div><div class="value">2026</div></div>
+    <div class="fact"><div class="label">Serving</div><div class="value">Salons &amp; food-service businesses in India</div></div>
+    <div class="fact"><div class="label">Support hours</div><div class="value">Mon–Sat, 10am–7pm IST</div></div>
+  </div>
+
+  <h2>How we operate</h2>
+  <p>We build in the open where we can. Our releases live on <a href="https://github.com/0xBHR4JJ/BizDash" target="_blank" rel="noopener">GitHub</a> — every signed installer, every change log, every version is public. Payments run through <a href="https://razorpay.com" target="_blank" rel="noopener">Razorpay</a>. Transactional email runs through <strong>Amazon SES</strong> in the Mumbai region. Our data lives in AWS ap-south-1 alongside it. See the <a href="../privacy/">Privacy Policy</a> for the full list of sub-processors and what data goes where.</p>
+
+  <h2>Why we exist</h2>
+  <p>The founder ran into the exact problem the product solves: shop owners in India need software that respects their time, doesn't require training staff, and just works on a slow café Wi-Fi. Every design decision in BizDash reflects that constraint — offline-first, one-hand operable, no gratuitous complexity.</p>
+
+  <h2>Get in touch</h2>
+  <p>We answer support and business enquiries at the address below, usually within a working day.</p>
+
+  <div class="contact-block">
+    <h3>Contact Bizorexa</h3>
+    <p><strong>Email:</strong> <a href="mailto:support@bizorexa.com">support@bizorexa.com</a></p>
+    <p><strong>Registered address:</strong> Pune, Maharashtra, India</p>
+    <p><strong>Product:</strong> BizDash — <a href="../">bizorexa.com</a></p>
+    <p><strong>Releases:</strong> <a href="https://github.com/bizorexa/bizdash-dist/releases" target="_blank" rel="noopener">github.com/bizorexa/bizdash-dist/releases</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="foot-tagline">Bizorexa builds BizDash — a modern business platform for Indian salons and food businesses.</div>
+  <div class="foot-links">
+    <a href="../">Home</a>
+    <a href="../privacy/">Privacy Policy</a>
+    <a href="../terms/">Terms of Service</a>
+    <a href="../refund/">Refund &amp; Cancellation</a>
+    <a href="mailto:support@bizorexa.com">support@bizorexa.com</a>
+  </div>
+  <div class="foot-copy">© 2026 Bizorexa. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
