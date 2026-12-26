@@ -97,7 +97,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-al
   <div class="eyebrow">Privacy Policy</div>
   <h1>How we handle your data</h1>
   <p class="lead">This Privacy Policy explains what personal information Bizorexa collects when you use BizDash, why we collect it, how we use it, and the rights you have under Indian law.</p>
-  <p class="updated">Last updated: 14 June 2026 · Effective from your first use of BizDash</p>
+  <p class="updated">Last updated: 25 December 2026 · Effective from your first use of BizDash</p>
 
   <h2>1. Who we are</h2>
   <p><strong>Bizorexa</strong> is a partnership firm based in Pune, Maharashtra, India. We build and operate <strong>BizDash</strong> — a desktop and mobile business operating platform for salons, restaurants and similar service businesses. Throughout this policy, "we", "us", "our" and "Bizorexa" refer to the firm. "You" and "your" refer to anyone who uses BizDash.</p>
@@ -118,6 +118,16 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-al
     <li><strong>Device identifier:</strong> A one-way hash of your device's hardware ID, used to track which devices are signed in to your account (for our single-device-per-Free-plan policy).</li>
     <li><strong>Session information:</strong> Login timestamps, JWT session tokens, IP address at login time. We keep this only as long as needed for security and abuse prevention.</li>
     <li><strong>Usage data:</strong> Aggregate counts like bills created per month, used to enforce plan limits.</li>
+  </ul>
+
+  <h3>2.3 Information your customers give you (handled on your behalf)</h3>
+  <p>When you use BizDash to bill a walk-in customer, you may enter that customer's name and mobile number. Under the DPDP Act, <strong>you (the business owner) are the Data Fiduciary</strong> for this information — it belongs to your customer, and you decide what it is used for. <strong>Bizorexa acts only as a Data Processor</strong> on your behalf: we store the data on the infrastructure you've signed up with and make it available back to you inside BizDash.</p>
+  <p>What this means in practice:</p>
+  <ul>
+    <li>You are responsible for obtaining your customer's consent before entering their contact into BizDash. A physical sign at the counter, a verbal confirmation, or a tick on the receipt all qualify as evidence.</li>
+    <li>If one of your customers asks you to delete or correct their record, you can do that directly from the Customers tab, or your records flow out automatically when you delete your BizDash account.</li>
+    <li>If you receive a DPDP request from a customer that you cannot action yourself, write to <a href="mailto:grievance@bizorexa.com">grievance@bizorexa.com</a> and we will help.</li>
+    <li>We do not use your customers' contact information for anything other than serving it back to you inside BizDash. We never market to them, share it with third parties, or use it to train models.</li>
   </ul>
 
   <h2>3. How we use your information</h2>
@@ -171,7 +181,16 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-al
     <li>Authentication uses short-lived JWTs (2-hour access tokens) and refresh tokens that can be revoked.</li>
     <li>We follow the principle of least privilege internally and review access regularly.</li>
   </ul>
-  <p>No system is perfectly secure. If we ever become aware of a security incident that affects your data, we will notify you and the relevant authorities as required by the Digital Personal Data Protection Act, 2023.</p>
+
+  <h3>6.1 Breach notification</h3>
+  <p>No system is perfectly secure. If we become aware of a personal-data breach that affects your information, we commit to:</p>
+  <ul>
+    <li><strong>Notify the Data Protection Board of India within 72 hours</strong> of detection, as required by the DPDP Act, 2023.</li>
+    <li><strong>Notify you by email within 72 hours</strong> of detection, with a description of what happened, what information was affected, what we are doing about it, and what we recommend you do.</li>
+    <li>Publish a status page or in-app notice as soon as we have confirmed facts to share.</li>
+    <li>Provide a follow-up written report within 30 days detailing the root cause and the steps taken to prevent a recurrence.</li>
+  </ul>
+  <p>We maintain an internal incident-response runbook so this timeline is achievable. If you believe you've spotted a security problem in BizDash, please report it to <a href="mailto:security@bizorexa.com">security@bizorexa.com</a> — we aim to acknowledge responsible disclosures within one business day.</p>
 
   <h2>7. Your rights under the DPDP Act, 2023</h2>
   <p>Under the Digital Personal Data Protection Act, 2023 (DPDP Act), you have the right to:</p>
@@ -183,7 +202,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-al
     <li><strong>Nominate</strong> another individual to exercise these rights on your behalf in the event of your incapacity or death.</li>
     <li><strong>File a grievance</strong> with our designated Grievance Officer (contact below), and escalate to the Data Protection Board of India if unresolved.</li>
   </ul>
-  <p>To exercise any of these rights, write to <a href="mailto:support@bizorexa.com">support@bizorexa.com</a>. We will respond within 30 days as required by the DPDP Act.</p>
+  <p>To exercise any of these rights, write to our Grievance Officer at <a href="mailto:grievance@bizorexa.com">grievance@bizorexa.com</a>. We will respond within 30 days as required by the DPDP Act.</p>
 
   <h2>8. Data retention</h2>
   <p>We keep your account information for as long as your account is active. After you delete your account, we retain:</p>
@@ -192,6 +211,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-al
     <li>Aggregated, anonymised usage data indefinitely for product improvement.</li>
     <li>Everything else is deleted within 90 days of your account-deletion request.</li>
   </ul>
+  <p><strong>A note on backups:</strong> our production database is backed up daily. Backups are encrypted at rest and rotate on a <strong>30-day cycle</strong>, so a record you delete today may remain in a backup snapshot for up to 30 days before it ages out and is permanently destroyed. Backups are not accessed except for disaster recovery, and we do not restore from a backup in a way that would resurrect data you've asked us to delete.</p>
 
   <h2>9. Cookies and similar technologies</h2>
   <p>BizDash uses only essential session cookies (or their mobile-app equivalent) for authentication. We do not use tracking cookies, analytics cookies, or advertising cookies. Our marketing website (bizorexa.com) does not set tracking cookies either.</p>
@@ -208,10 +228,12 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding:40px 24px 30px;text-al
   <h2>13. Contact us</h2>
   <div class="contact-block">
     <h3>Grievance Officer · Bizorexa</h3>
-    <p>For any privacy-related question, request, or complaint:</p>
-    <p><strong>Email:</strong> <a href="mailto:support@bizorexa.com">support@bizorexa.com</a></p>
+    <p>For any privacy-related question, DPDP request, or complaint:</p>
+    <p><strong>Email:</strong> <a href="mailto:grievance@bizorexa.com">grievance@bizorexa.com</a></p>
+    <p><strong>General support:</strong> <a href="mailto:support@bizorexa.com">support@bizorexa.com</a></p>
+    <p><strong>Security disclosures:</strong> <a href="mailto:security@bizorexa.com">security@bizorexa.com</a></p>
     <p><strong>Address:</strong> Bizorexa, Pune, Maharashtra, India</p>
-    <p>We aim to acknowledge within 48 hours and resolve within 30 days.</p>
+    <p>We aim to acknowledge within 48 hours and resolve within 30 days. If your grievance remains unresolved, you have the right to escalate to the <strong>Data Protection Board of India</strong>.</p>
   </div>
 </main>
 
